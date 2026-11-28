@@ -86,7 +86,7 @@ Smoke check: onboarding, sample meeting, one AI service with a good key, End Mee
 ## 3. Check the draft
 
 - The draft's own files over the last published version, on the platforms the plan names (always the Mac): same bundle id / requirement, settings and records kept, the update check doesn't offer the draft. Put the last published Mac app in the VM's `~/backup` first.
-- Any bug: recut. Its Chinese item goes into the now dated `site/changelog.json` entry for this version. `gh release delete v<x.y.z> -R wquguru/cicada --yes`, `git push --delete origin v<x.y.z>`, `git tag -d v<x.y.z>`; commit the fix, re-verify it, run `scripts/release.sh <x.y.z>` again (same version: drafts are never public). If it can't be fixed, leave the draft and report.
+- Any bug: recut. Its Chinese item goes into the now dated `site/changelog.json` entry for this version. `gh release delete v<x.y.z> -R quyen2867/cicada --yes`, `git push --delete origin v<x.y.z>`, `git tag -d v<x.y.z>`; commit the fix, re-verify it, run `scripts/release.sh <x.y.z>` again (same version: drafts are never public). If it can't be fixed, leave the draft and report.
 
 ## 4. Publish (only if the gate holds)
 

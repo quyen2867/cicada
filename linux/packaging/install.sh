@@ -3,8 +3,8 @@ set -e
 src="$(cd "$(dirname "$0")" && pwd)"
 lib="$HOME/.local/lib/cicada"; bin="$HOME/.local/bin"; share="$HOME/.local/share"
 if [ "$1" = "--remove" ]; then
-  rm -rf "$lib" "$bin/cicada" "$share/applications/com.wquguru.cicada.desktop" "$share/icons/hicolor/scalable/apps/cicada.svg" \
-         "${XDG_CONFIG_HOME:-$HOME/.config}/autostart/com.wquguru.cicada.desktop"
+  rm -rf "$lib" "$bin/cicada" "$share/applications/com.quyen2867.cicada.desktop" "$share/icons/hicolor/scalable/apps/cicada.svg" \
+         "${XDG_CONFIG_HOME:-$HOME/.config}/autostart/com.quyen2867.cicada.desktop"
   python3 - <<'PY' 2>/dev/null || true
 from gi.repository import Gio
 schema = "org.gnome.settings-daemon.plugins.media-keys"
@@ -28,7 +28,7 @@ for d in models lib; do [ -d "$src/$d" ] && cp -R "$src/$d" "$lib/"; done
 cp "$src/cicada.svg" "$lib/"
 cp "$src/VERSION" "$lib/"
 ln -sf "$lib/bin/cicada" "$bin/cicada"
-sed "s|@BIN@|$lib/bin/cicada|" "$src/com.wquguru.cicada.desktop" > "$share/applications/com.wquguru.cicada.desktop"
+sed "s|@BIN@|$lib/bin/cicada|" "$src/com.quyen2867.cicada.desktop" > "$share/applications/com.quyen2867.cicada.desktop"
 cp "$src/cicada.svg" "$share/icons/hicolor/scalable/apps/cicada.svg"
 gtk-update-icon-cache -q "$share/icons/hicolor" 2>/dev/null || true
 echo "Cicada installed: open it from the app grid (知了 / Cicada)."

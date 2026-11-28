@@ -11,7 +11,7 @@ enum DevBuild {
     static var supportFolder: String { isDev ? "LiveSubs Dev" : "LiveSubs" }
 
     static let channel = ProcessInfo.processInfo.environment["CICADA_DEBUG_CHANNEL"].flatMap { $0.isEmpty ? nil : $0 }
-    static var debugChannel: String { "com.wquguru.cicada.debug" + (channel.map { "." + $0 } ?? "") }
+    static var debugChannel: String { "com.quyen2867.cicada.debug" + (channel.map { "." + $0 } ?? "") }
 
     static var logPath: String {
         let base = isDev ? "/tmp/livesubs-dev-debug" : "/tmp/livesubs-debug"

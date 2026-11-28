@@ -14,7 +14,7 @@
   &nbsp;
   <a href="https://cicada.indaloop.app/download/"><img src="https://img.shields.io/badge/下载-Mac%20·%20Windows%20·%20Linux%20·%20Android-15171C?style=for-the-badge" alt="下载 Mac、Windows、Linux、Android 版" height="36"></a>
   &nbsp;
-  <a href="https://x.com/wquguru"><img src="https://img.shields.io/badge/关注-@wquguru-000000?style=for-the-badge&logo=x&logoColor=white" alt="在 X 上关注 @wquguru" height="36"></a>
+  <a href="https://github.com/quyen2867"><img src="https://img.shields.io/badge/关注-@quyen2867-15171C?style=for-the-badge&logo=github&logoColor=white" alt="在 GitHub 上关注 @quyen2867" height="36"></a>
 </p>
 
 <p align="center">
@@ -27,9 +27,9 @@
 
 <p align="center">⭐ 觉得有用请点个 Star，方便随时找回</p>
 
-<p align="center"><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a></p>
+<p align="center"><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.vi.md">Tiếng Việt</a></p>
 
-> **由 [@quyen2867](https://github.com/quyen2867) 维护** — 本仓库是 [wquguru/cicada](https://github.com/wquguru/cicada) 的分支。原始作品与版权归 [@wquguru](https://github.com/wquguru) 所有，采用 Apache-2.0 许可证。
+> **由 [@quyen2867](https://github.com/quyen2867) 维护** · 采用 Apache-2.0 许可证。
 
 > [!WARNING]
 > **声明**: 知了与任何加密货币、代币或 NFT 无关，从未发行、也不会发行任何币。
@@ -140,7 +140,7 @@ Mac 版用到什么功能才要什么权限，拒了也不耽误别的功能：
 
 ## 系统要求与安装
 
-安装包都在 [Releases 页面](https://github.com/quyen2867/cicada/releases/latest) 或 [官网](https://cicada.indaloop.app)，可用 Releases 里的 `checksums.txt` 核对 SHA-256。有问题可以去 X 找作者 [@wquguru](https://x.com/wquguru)。
+安装包都在 [Releases 页面](https://github.com/quyen2867/cicada/releases/latest) 或 [官网](https://cicada.indaloop.app)，可用 Releases 里的 `checksums.txt` 核对 SHA-256。有问题可以在 [quyen2867/cicada](https://github.com/quyen2867/cicada/issues) 提 Issue。
 
 ### Mac
 
@@ -180,7 +180,7 @@ Mac 版用到什么功能才要什么权限，拒了也不耽误别的功能：
 退出知了，从应用程序文件夹拖进废纸篓即可。会议记录和录音在 `~/Library/Application Support/LiveSubs`，不用可手动删。清除设置运行：
 
 ```bash
-defaults delete com.wquguru.cicada
+defaults delete com.quyen2867.cicada
 ```
 
 ## 开发

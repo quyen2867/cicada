@@ -6,11 +6,11 @@ val appVersionCode = appVersion.split(".").map { it.toInt() }.let { (a, b, c) ->
 val releaseKeystore = System.getenv("CICADA_KEYSTORE")?.let { file(it) }?.takeIf { it.isFile }
 
 android {
-    namespace = "com.wquguru.cicada"
+    namespace = "com.quyen2867.cicada"
     compileSdk = 36
     ndkVersion = "29.0.14206865"
     defaultConfig {
-        applicationId = "com.wquguru.cicada"
+        applicationId = "com.quyen2867.cicada"
         minSdk = 29
         targetSdk = 36
         versionCode = appVersionCode

@@ -14,7 +14,7 @@
   &nbsp;
   <a href="https://cicada.indaloop.app/en/download/"><img src="https://img.shields.io/badge/Download-Mac%20·%20Windows%20·%20Linux%20·%20Android-15171C?style=for-the-badge" alt="Download for Mac, Windows, Linux and Android" height="36"></a>
   &nbsp;
-  <a href="https://x.com/wquguru"><img src="https://img.shields.io/badge/Follow-@wquguru-000000?style=for-the-badge&logo=x&logoColor=white" alt="Follow @wquguru on X" height="36"></a>
+  <a href="https://github.com/quyen2867"><img src="https://img.shields.io/badge/Follow-@quyen2867-15171C?style=for-the-badge&logo=github&logoColor=white" alt="Follow @quyen2867 on GitHub" height="36"></a>
 </p>
 
 <p align="center">
@@ -27,9 +27,9 @@
 
 <p align="center">⭐ Star this repo if you find it useful so you can find it again later</p>
 
-<p align="center"><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a></p>
+<p align="center"><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.vi.md">Tiếng Việt</a></p>
 
-> **Maintained by [@quyen2867](https://github.com/quyen2867)** — this repository is a fork of [wquguru/cicada](https://github.com/wquguru/cicada). All original work and credit belong to [@wquguru](https://github.com/wquguru); licensed under Apache-2.0.
+> **Maintained by [@quyen2867](https://github.com/quyen2867)** · Licensed under Apache-2.0.
 
 > [!WARNING]
 > **Notice**: Cicada has nothing to do with any cryptocurrency, token or NFT. We have never issued a coin and never will.
@@ -140,7 +140,7 @@ After switching, live notes and full-sentence translation still work, and OpenRo
 
 ## Requirements & Installation
 
-Installers are on the [Releases page](https://github.com/quyen2867/cicada/releases/latest) and [the website](https://cicada.indaloop.app), and you can verify SHA-256 checksums against `checksums.txt` in Releases. If you run into questions, reach out to the author [@wquguru](https://x.com/wquguru) on X.
+Installers are on the [Releases page](https://github.com/quyen2867/cicada/releases/latest) and [the website](https://cicada.indaloop.app), and you can verify SHA-256 checksums against `checksums.txt` in Releases. If you run into questions, open an issue at [quyen2867/cicada](https://github.com/quyen2867/cicada/issues).
 
 ### Mac
 
@@ -180,7 +180,7 @@ In rough order of priority; feel free to open an Issue for what you'd like to se
 Quit Cicada and drag it from the Applications folder to the Trash. Meeting records and recordings are in `~/Library/Application Support/LiveSubs` and can be deleted manually if no longer needed. To clear settings, run:
 
 ```bash
-defaults delete com.wquguru.cicada
+defaults delete com.quyen2867.cicada
 ```
 
 ## Development

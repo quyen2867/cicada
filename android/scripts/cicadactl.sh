@@ -1,7 +1,7 @@
 #!/bin/bash
 set -euo pipefail
 adb="$HOME/.cicada-android/sdk/platform-tools/adb"
-pkg=com.wquguru.cicada.dev
+pkg=com.quyen2867.cicada.dev
 case "${1:-state}" in
   push)
     "$adb" push "$2" /data/local/tmp/cicada-push >/dev/null
@@ -18,7 +18,7 @@ case "${1:-state}" in
     set -- key import key-import ;;
   log) exec "$adb" shell "run-as $pkg cat cache/cicada-dev-debug.log" ;;
 esac
-send() { "$adb" shell am broadcast -a com.wquguru.cicada.dev.DEBUG -p "$pkg" -f 0x20 --es cmd "'$*'" 2>&1; }
+send() { "$adb" shell am broadcast -a com.quyen2867.cicada.dev.DEBUG -p "$pkg" -f 0x20 --es cmd "'$*'" 2>&1; }
 out=$(send "$@"); printf "%s" "$out" | grep -q "data=" || { sleep 2; out=$(send "$@"); }
 data=$(printf '%s' "$out" | sed -n 's/.*data="\(.*\)"$/\1/p' | tr -d '\r')
 [ -n "$data" ] && echo "$data" || { echo "$out" >&2; exit 1; }

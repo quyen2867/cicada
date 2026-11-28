@@ -8,7 +8,7 @@ else
   pw=$(openssl rand -hex 24)
   mkdir -p "$(dirname "$ks")"
   "$keytool" -genkeypair -keystore "$ks" -storetype PKCS12 -alias cicada -keyalg RSA -keysize 4096 \
-    -validity 10950 -dname "CN=Cicada, O=wquguru" -storepass "$pw" -keypass "$pw" >/dev/null
+    -validity 10950 -dname "CN=Cicada, O=quyen2867" -storepass "$pw" -keypass "$pw" >/dev/null
   chmod 600 "$ks"
   security add-generic-password -a "$USER" -s cicada-android-release -w "$pw" -U
   echo "made $ks; the password is in the Keychain (security find-generic-password -s cicada-android-release -w)"

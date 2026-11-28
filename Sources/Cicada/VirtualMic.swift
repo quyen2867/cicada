@@ -194,7 +194,7 @@ final class LoopbackRecorder: @unchecked Sendable {
     private(set) var sampleRate: Double = 48_000
     private var firstAt: Date?
     var startedAt: Date? { lock.lock(); defer { lock.unlock() }; return firstAt }
-    private let queue = DispatchQueue(label: "com.wquguru.cicada.loopback")
+    private let queue = DispatchQueue(label: "com.quyen2867.cicada.loopback")
 
     func start(deviceID: AudioObjectID) -> Bool {
         device = deviceID

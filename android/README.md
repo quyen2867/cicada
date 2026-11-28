@@ -24,7 +24,7 @@ Cicada 的 Android 版：把手机里播放的声音（或面对面时麦克风�
 ```bash
 scripts/install-sdk.sh        # 一次：JDK、Gradle、Android SDK、NDK、模拟器装到 ~/.cicada-android，不用 sudo；版本固定，下载都校验哈希；--old 再装一个 Android 10 模拟器
 scripts/test.sh               # 单元测试
-scripts/build.sh              # 开发版 build/Cicada-dev.apk（com.wquguru.cicada.dev）；RELEASE=1 出签名的 build/Cicada-<版本>-Android.apk
+scripts/build.sh              # 开发版 build/Cicada-dev.apk（com.quyen2867.cicada.dev）；RELEASE=1 出签名的 build/Cicada-<版本>-Android.apk
 scripts/keystore.sh           # 一次：生成发布签名密钥（~/.cicada-android/release.jks，密码在钥匙串）；--github 顺便存进 Actions secrets。文件和密码都要备份，丢了就没法给已装的人升级
 python3 scripts/strings.py    # 查缺翻译的文案（--write 追加 TODO）
 scripts/cli.sh listen ../windows/spike/clips/en.wav --target zh-CN --notes   # 真实调用 Ming 和 Ling
@@ -46,11 +46,11 @@ scripts/shot.sh                     # 截图：悬浮窗应是黑块；capture o
 scripts/tap.sh "开始听"             # 按屏幕上的文字点（系统对话框也行），用来走真实界面
 ```
 
-`cicadactl.sh` 的命令见 `app/src/main/kotlin/com/wquguru/cicada/DebugReceiver.kt`（state、start、stop、feed、sample、view、capture、overlay show|hide|collapse|expand、target、ui、show main|live|records|record|settings|ai|onboarding、import、provider、ai-model（hear|text|voice|notes）、ai-base、ai-notes same|own、ai-notes-base、notes-key import|remove、ai-custom-only on|off、key import、voice-try、updatefeed、update check|download|job|notify，以及改正听错的词的 fixes on|off、asknames on|off、silent、heard、vocab add|remove|state、fixstate、fixanswer yes|no、fixrevert、fixlater、fixundo、fixedit、pinyin，分享链接的 share <id>[,full][,pw]、unshare、shares、shareSheet、delete、shareserver、clipboard，存到文件夹的 export state|pick|folder <tree uri>|all|retry|off）。`export pick` 打开系统的文件夹选择器（“使用此文件夹”和“允许”可以用 `tap.sh` 点）；`export folder` 只接受已经授权过的 tree URI，没授权时显示“找不到”那一行。`share` 用正式的 cicada.indaloop.app（`adb reverse tcp:<端口> tcp:<端口>` 后 `shareserver http://127.0.0.1:<端口>` 改指本机的 wrangler dev（模拟器走代理时 10.0.2.2 连不上），另用 files/share-device-local.json），设备只注册一次（files/share-device.json，别删）；测试只用合成的会议记录，用完 unshare。`silent` 开一场没有声音的会，`heard <一句话>` 当作听到一整句，翻译和改词都走当前的 AI 服务，不用放声音。只有开发版有，且只接受 adb。开发版默认不检查更新（点设置里的“检查更新”或用下面的命令后才查）：`cicadactl.sh push feed.json && cicadactl.sh updatefeed feed.json` 指向一份测试用的 release JSON（不带参数就是 GitHub），`adb shell cmd jobscheduler run -f com.wquguru.cicada.dev 7` 立刻跑一次后台检查。
+`cicadactl.sh` 的命令见 `app/src/main/kotlin/com/quyen2867/cicada/DebugReceiver.kt`（state、start、stop、feed、sample、view、capture、overlay show|hide|collapse|expand、target、ui、show main|live|records|record|settings|ai|onboarding、import、provider、ai-model（hear|text|voice|notes）、ai-base、ai-notes same|own、ai-notes-base、notes-key import|remove、ai-custom-only on|off、key import、voice-try、updatefeed、update check|download|job|notify，以及改正听错的词的 fixes on|off、asknames on|off、silent、heard、vocab add|remove|state、fixstate、fixanswer yes|no、fixrevert、fixlater、fixundo、fixedit、pinyin，分享链接的 share <id>[,full][,pw]、unshare、shares、shareSheet、delete、shareserver、clipboard，存到文件夹的 export state|pick|folder <tree uri>|all|retry|off）。`export pick` 打开系统的文件夹选择器（“使用此文件夹”和“允许”可以用 `tap.sh` 点）；`export folder` 只接受已经授权过的 tree URI，没授权时显示“找不到”那一行。`share` 用正式的 cicada.indaloop.app（`adb reverse tcp:<端口> tcp:<端口>` 后 `shareserver http://127.0.0.1:<端口>` 改指本机的 wrangler dev（模拟器走代理时 10.0.2.2 连不上），另用 files/share-device-local.json），设备只注册一次（files/share-device.json，别删）；测试只用合成的会议记录，用完 unshare。`silent` 开一场没有声音的会，`heard <一句话>` 当作听到一整句，翻译和改词都走当前的 AI 服务，不用放声音。只有开发版有，且只接受 adb。开发版默认不检查更新（点设置里的“检查更新”或用下面的命令后才查）：`cicadactl.sh push feed.json && cicadactl.sh updatefeed feed.json` 指向一份测试用的 release JSON（不带参数就是 GitHub），`adb shell cmd jobscheduler run -f com.quyen2867.cicada.dev 7` 立刻跑一次后台检查。
 
 界面按 claude.ai 上的设计画布实现：首页、正在听、悬浮窗（纪要卡片 / 字幕条 / 小圆点）、三步引导、会议记录、会议详情、设置。文案用 Gemini（`google/gemini-4-argon`）审过一遍，与 Mac 共用的文案沿用 Mac 的译法。
 
-播放其他 app 的声音：`adb push clip.wav /sdcard/Music/`，装上 `tools/player`（`scripts/gradle.sh :tools:player:assembleDebug`，`adb install -g`），再 `am start -n com.wquguru.cicada.player/.Play -d file:///sdcard/Music/clip.wav`。Android 14 以上的模拟器也可以用自带的 YouTube Music 预览。注意：目标 SDK 低于 29 的 app（比如 Android 10 模拟器自带的 Play Music）系统一律不让采集；Android 10 模拟器里的 Chrome 也采集不到。
+播放其他 app 的声音：`adb push clip.wav /sdcard/Music/`，装上 `tools/player`（`scripts/gradle.sh :tools:player:assembleDebug`，`adb install -g`），再 `am start -n com.quyen2867.cicada.player/.Play -d file:///sdcard/Music/clip.wav`。Android 14 以上的模拟器也可以用自带的 YouTube Music 预览。注意：目标 SDK 低于 29 的 app（比如 Android 10 模拟器自带的 Play Music）系统一律不让采集；Android 10 模拟器里的 Chrome 也采集不到。
 
 调试接收器只在开发版的 manifest 里（`app/src/debug/`），没运行或被强行停止时 `cicadactl.sh` 也能叫醒它。
 

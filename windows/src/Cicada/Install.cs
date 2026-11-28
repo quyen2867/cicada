@@ -10,7 +10,7 @@ static class Install
     public static string Folder => Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Programs", "Cicada");
     public static string Exe => Path.Combine(Folder, "Cicada.exe");
     const string UninstallKey = @"Software\Microsoft\Windows\CurrentVersion\Uninstall\Cicada";
-    public const string Mutex = "com.wquguru.cicada";
+    public const string Mutex = "com.quyen2867.cicada";
 
     public static string? InstalledVersion()
     {
@@ -120,7 +120,7 @@ static class Install
         using var k = Registry.CurrentUser.CreateSubKey(UninstallKey);
         k.SetValue("DisplayName", SetupPlan.DisplayName);
         k.SetValue("DisplayVersion", Controller.Version);
-        k.SetValue("Publisher", "wquguru");
+        k.SetValue("Publisher", "quyen2867");
         k.SetValue("DisplayIcon", $"{Exe},0");
         k.SetValue("InstallLocation", Folder);
         k.SetValue("UninstallString", $"\"{Exe}\" --uninstall");

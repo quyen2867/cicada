@@ -1,4 +1,4 @@
-package com.wquguru.cicada.player
+package com.quyen2867.cicada.player
 
 import android.app.Activity
 import android.media.AudioAttributes

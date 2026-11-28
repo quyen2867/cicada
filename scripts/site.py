@@ -24,7 +24,7 @@ ASSETS = {
 }
 OLD_ASSETS = {("windows", "1.1.0"): {"x64": "Cicada-Setup.exe", "arm64": "Cicada-Setup-arm64.exe"}}
 FIRST_INTEL = (1, 3, 0)
-X = "https://x.com/wquguru"
+X = "https://github.com/quyen2867"
 STATIC = ["style.css", "icon.svg", "icon.png", "og.png", "og-en.png", "og-ja.png", "og-ko.png", "img", "audio", "share.js"]
 SAMPLES = {
     "en": ("audio/meeting-en.m4a", 8.8, [(0, 0.25, 2.34), (1, 2.56, 6.97), (0, 7.17, 8.45)]),
@@ -199,7 +199,7 @@ def main():
     dl = downloads(released)
     mac_dl = dl["mac"][1]["dmg"] if "mac" in dl else DOWNLOAD
     common = {"SITE": SITE, "REPO": REPO, "DOWNLOAD": mac_dl, "VERSION": latest["version"], "REV": rev(),
-              "X": X, "X_LINK": f'<a href="{X}">@wquguru</a>'}
+              "X": X, "X_LINK": f'<a href="{X}">@quyen2867</a>'}
 
     if os.path.isdir(OUT):
         shutil.rmtree(OUT)
@@ -351,7 +351,7 @@ def main():
           '<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">'
           f'<title>知了更新日志</title><id>{SITE}changelog/</id>'
           f'<link href="{SITE}changelog/"/><link rel="self" href="{SITE}feed.xml"/>'
-          f'<updated>{latest["date"]}T00:00:00Z</updated><author><name>wquguru</name><uri>{X}</uri></author>'
+          f'<updated>{latest["date"]}T00:00:00Z</updated><author><name>quyen2867</name><uri>{X}</uri></author>'
           + "".join(entries) + "</feed>\n")
 
     write("sitemap.xml", '<?xml version="1.0" encoding="utf-8"?>\n'

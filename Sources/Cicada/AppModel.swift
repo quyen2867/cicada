@@ -1729,7 +1729,7 @@ final class AppModel: ObservableObject {
         }
     }
 
-    // MARK: Debug control (only with `defaults write com.wquguru.cicada debug -bool true`)
+    // MARK: Debug control (only with `defaults write com.quyen2867.cicada debug -bool true`)
 
     func installDebugControl() {
         guard settings.debug || DevBuild.isDev else { return }

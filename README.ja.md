@@ -14,7 +14,7 @@
   &nbsp;
   <a href="https://cicada.indaloop.app/ja/download/"><img src="https://img.shields.io/badge/Download-Mac%20·%20Windows%20·%20Linux%20·%20Android-15171C?style=for-the-badge" alt="Mac・Windows・Linux・Android 版をダウンロード" height="36"></a>
   &nbsp;
-  <a href="https://x.com/wquguru"><img src="https://img.shields.io/badge/Follow-@wquguru-000000?style=for-the-badge&logo=x&logoColor=white" alt="X で @wquguru をフォロー" height="36"></a>
+  <a href="https://github.com/quyen2867"><img src="https://img.shields.io/badge/Follow-@quyen2867-15171C?style=for-the-badge&logo=github&logoColor=white" alt="GitHub で @quyen2867 をフォロー" height="36"></a>
 </p>
 
 <p align="center">
@@ -27,9 +27,9 @@
 
 <p align="center">⭐ 役に立ったら Star を。あとで見つけやすくなります</p>
 
-<p align="center"><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a></p>
+<p align="center"><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.vi.md">Tiếng Việt</a></p>
 
-> **保守: [@quyen2867](https://github.com/quyen2867)** — このリポジトリは [wquguru/cicada](https://github.com/wquguru/cicada) のフォークです。オリジナルの作品とクレジットは [@wquguru](https://github.com/wquguru) に属し、Apache-2.0 ライセンスです。
+> **保守: [@quyen2867](https://github.com/quyen2867)** · Apache-2.0 ライセンス。
 
 > [!WARNING]
 > **お知らせ**: Cicada はいかなる暗号資産・トークン・NFT とも無関係です。コインを発行したことはなく、今後も発行しません。
@@ -140,7 +140,7 @@ Mac 版は使う機能に必要な権限だけを求め、拒否してもほか�
 
 ## 動作環境とインストール
 
-インストーラーはすべて [Releases ページ](https://github.com/quyen2867/cicada/releases/latest)または[公式サイト](https://cicada.indaloop.app/ja/)にあり、Releases の `checksums.txt` で SHA-256 を照合できます。質問があれば X で作者の [@wquguru](https://x.com/wquguru) までご連絡ください。
+インストーラーはすべて [Releases ページ](https://github.com/quyen2867/cicada/releases/latest)または[公式サイト](https://cicada.indaloop.app/ja/)にあり、Releases の `checksums.txt` で SHA-256 を照合できます。質問があれば [quyen2867/cicada](https://github.com/quyen2867/cicada/issues) に Issue を立ててください。
 
 ### Mac
 
@@ -180,7 +180,7 @@ Android 10 以降が必要です。`Cicada-<バージョン>-Android.apk` をダ
 Cicada を終了し、アプリケーションフォルダからゴミ箱にドラッグします。会議の記録と録音は `~/Library/Application Support/LiveSubs` にあり、不要であれば手動で削除できます。設定を消去するには次を実行します：
 
 ```bash
-defaults delete com.wquguru.cicada
+defaults delete com.quyen2867.cicada
 ```
 
 ## 開発

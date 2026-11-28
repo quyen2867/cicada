@@ -14,7 +14,7 @@
   &nbsp;
   <a href="https://cicada.indaloop.app/ko/download/"><img src="https://img.shields.io/badge/%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-Mac%20·%20Windows%20·%20Linux%20·%20Android-15171C?style=for-the-badge" alt="Mac, Windows, Linux, Android 다운로드" height="36"></a>
   &nbsp;
-  <a href="https://x.com/wquguru"><img src="https://img.shields.io/badge/%ED%8C%94%EB%A1%9C%EC%9A%B0-@wquguru-000000?style=for-the-badge&logo=x&logoColor=white" alt="X에서 @wquguru 팔로우" height="36"></a>
+  <a href="https://github.com/quyen2867"><img src="https://img.shields.io/badge/%ED%8C%94%EB%A1%9C%EC%9A%B0-@quyen2867-15171C?style=for-the-badge&logo=github&logoColor=white" alt="GitHub에서 @quyen2867 팔로우" height="36"></a>
 </p>
 
 <p align="center">
@@ -27,9 +27,9 @@
 
 <p align="center">⭐ 쓸 만하다면 나중에 다시 찾기 쉽게 Star를 눌러 주세요</p>
 
-<p align="center"><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a></p>
+<p align="center"><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.vi.md">Tiếng Việt</a></p>
 
-> **관리자: [@quyen2867](https://github.com/quyen2867)** — 이 저장소는 [wquguru/cicada](https://github.com/wquguru/cicada)의 포크입니다. 원본 작업과 저작권은 [@wquguru](https://github.com/wquguru)에게 있으며 Apache-2.0 라이선스를 따릅니다.
+> **관리자: [@quyen2867](https://github.com/quyen2867)** · Apache-2.0 라이선스를 따릅니다.
 
 > [!WARNING]
 > **공지**: Cicada는 어떤 암호화폐, 토큰, NFT와도 관련이 없습니다. 코인을 발행한 적이 없고 앞으로도 발행하지 않습니다.
@@ -140,7 +140,7 @@ Mac 버전은 필요한 기능을 쓸 때만 권한을 요청하며, 거부해�
 
 ## 시스템 요구 사항 및 설치
 
-설치 파일은 모두 [Releases 페이지](https://github.com/quyen2867/cicada/releases/latest)나 [웹사이트](https://cicada.indaloop.app/ko/)에 있으며, Releases의 `checksums.txt`로 SHA-256을 대조할 수 있습니다. 문의 사항은 X에서 개발자 [@wquguru](https://x.com/wquguru)에게 연락해 주세요.
+설치 파일은 모두 [Releases 페이지](https://github.com/quyen2867/cicada/releases/latest)나 [웹사이트](https://cicada.indaloop.app/ko/)에 있으며, Releases의 `checksums.txt`로 SHA-256을 대조할 수 있습니다. 문의 사항은 [quyen2867/cicada](https://github.com/quyen2867/cicada/issues)에 Issue를 열어 주세요.
 
 ### Mac
 
@@ -180,7 +180,7 @@ Android 10 이상이 필요합니다. `Cicada-<버전>-Android.apk`를 내려받
 Cicada를 종료하고 응용 프로그램 폴더에서 휴지통으로 끌어다 놓으면 됩니다. 회의 기록과 녹음은 `~/Library/Application Support/LiveSubs`에 있으며 필요 없으면 수동으로 지우세요. 설정을 지우려면 다음을 실행하세요.
 
 ```bash
-defaults delete com.wquguru.cicada
+defaults delete com.quyen2867.cicada
 ```
 
 ## 개발
