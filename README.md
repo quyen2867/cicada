@@ -2,7 +2,7 @@
   <img src="docs/icon.png" width="128" height="128" alt="Biểu tượng Cicada">
 </p>
 
-<h1 align="center">Cicada · 知了</h1>
+<h1 align="center">Cicada</h1>
 
 <p align="center">
   Mọi cuộc gọi. Mọi buổi phát trực tiếp. Không còn rào cản ngôn ngữ.<br>
