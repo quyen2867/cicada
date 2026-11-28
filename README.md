@@ -1,20 +1,20 @@
 <p align="center">
-  <img src="docs/icon.png" width="128" height="128" alt="Cicada icon">
+  <img src="docs/icon.png" width="128" height="128" alt="Biểu tượng Cicada">
 </p>
 
 <h1 align="center">Cicada · 知了</h1>
 
 <p align="center">
-  Every call. Every stream. No language barrier.<br>
-  Understand, speak back, and remember everything. Live meeting notes, bilingual transcripts, subtitles and interpreting on Mac, Windows, Linux and Android.
+  Mọi cuộc gọi. Mọi buổi phát trực tiếp. Không còn rào cản ngôn ngữ.<br>
+  Hiểu, trả lời và ghi nhớ mọi thứ. Ghi chú cuộc họp theo thời gian thực, bản ghi song ngữ, phụ đề và thông dịch trên Mac, Windows, Linux và Android.
 </p>
 
 <p align="center">
-  <a href="https://cicada.indaloop.app"><img src="https://img.shields.io/badge/Website-cicada.indaloop.app-E8552B?style=for-the-badge" alt="Website: cicada.indaloop.app" height="36"></a>
+  <a href="https://cicada.indaloop.app"><img src="https://img.shields.io/badge/Website-cicada.indaloop.app-E8552B?style=for-the-badge" alt="Trang web: cicada.indaloop.app" height="36"></a>
   &nbsp;
-  <a href="https://cicada.indaloop.app/en/download/"><img src="https://img.shields.io/badge/Download-Mac%20·%20Windows%20·%20Linux%20·%20Android-15171C?style=for-the-badge" alt="Download for Mac, Windows, Linux and Android" height="36"></a>
+  <a href="https://cicada.indaloop.app/en/download/"><img src="https://img.shields.io/badge/T%E1%BA%A3i-Mac%20%C2%B7%20Windows%20%C2%B7%20Linux%20%C2%B7%20Android-15171C?style=for-the-badge" alt="Tải cho Mac, Windows, Linux và Android" height="36"></a>
   &nbsp;
-  <a href="https://github.com/quyen2867"><img src="https://img.shields.io/badge/Follow-@quyen2867-15171C?style=for-the-badge&logo=github&logoColor=white" alt="Follow @quyen2867 on GitHub" height="36"></a>
+  <a href="https://github.com/quyen2867"><img src="https://img.shields.io/badge/Follow-@quyen2867-15171C?style=for-the-badge&logo=github&logoColor=white" alt="Theo dõi @quyen2867 trên GitHub" height="36"></a>
 </p>
 
 <p align="center">
@@ -25,176 +25,176 @@
   <img src="https://img.shields.io/badge/license-Apache--2.0-blue" alt="Apache-2.0">
 </p>
 
-<p align="center">⭐ Star this repo if you find it useful so you can find it again later</p>
+<p align="center">⭐ Đặt Star cho repo nếu bạn thấy hữu ích để tìm lại sau này nhé</p>
 
 <p align="center"><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.vi.md">Tiếng Việt</a></p>
 
-> **Maintained by [@quyen2867](https://github.com/quyen2867)** · Licensed under Apache-2.0.
+> **Được duy trì bởi [@quyen2867](https://github.com/quyen2867)** · Giấy phép Apache-2.0.
 
 > [!WARNING]
-> **Notice**: Cicada has nothing to do with any cryptocurrency, token or NFT. We have never issued a coin and never will.
+> **Lưu ý**: Cicada không liên quan đến bất kỳ loại tiền mã hóa, token hay NFT nào. Chúng tôi chưa từng phát hành đồng coin nào và sẽ không bao giờ làm vậy.
 
-In meetings or livestreams, Cicada gives you live bilingual subtitles and writes structured meeting notes as it listens. When it's your turn to speak, hold the talk key (right `⌥` on Mac, right `Ctrl` on Windows, customizable) and talk—the other side hears your translated voice right in the call. Cicada listens to system audio directly without sending bots into the meeting, so no one else notices a thing. On Apple silicon Macs, all speech recognition runs on device, so audio never leaves your computer.
+Trong các cuộc họp hoặc buổi phát trực tiếp, Cicada hiển thị phụ đề song ngữ theo thời gian thực và viết ghi chú cuộc họp có cấu trúc ngay khi nghe. Khi đến lượt bạn nói, hãy giữ phím nói (phím `⌥` bên phải trên Mac, phím `Ctrl` bên phải trên Windows, có thể tùy chỉnh) và nói—bên kia sẽ nghe thấy giọng nói đã được dịch ngay trong cuộc gọi. Cicada nghe trực tiếp âm thanh hệ thống mà không cần gửi bot vào cuộc họp, nên không ai nhận ra điều gì. Trên máy Mac dùng chip Apple silicon, toàn bộ nhận diện giọng nói đều chạy ngay trên thiết bị, vì vậy âm thanh không bao giờ rời khỏi máy tính của bạn.
 
-**Where it works**: Anything that plays sound on your computer—Tencent Meeting, Feishu, DingTalk, WeCom, Zoom, Teams, Google Meet, Webex, Discord, and Telegram voice chats, plus X Spaces, YouTube, Twitch, Bilibili Live, podcasts, and web pages. On phones, the system blocks recording audio from call and meeting apps—put it on speaker and use In person instead.
-
-<p align="center">
-  <img src="docs/demo.gif" width="800" alt="A Bloomberg English livestream on YouTube with Cicada's live Chinese notes, topics, and fishbone diagram on the right and bilingual subtitles at the bottom">
-</p>
-
-## Platforms
-
-| Platform | Requirements | Notes |
-|---|---|---|
-| Mac | macOS 14.4+, Apple silicon / Intel | Full feature set. On-device recognition on Apple silicon (works without a key); Intel needs a Ling key (speech recognized by Ming) |
-| Windows | Windows 10 2004+, x64 / ARM64 | Needs an AI service key (Ling, OpenRouter, ZenMux, etc.); see [windows/](windows/README.md) |
-| Linux | Ubuntu 22.04 / 24.04 desktop | Needs an AI service key; the notes window is visible in screen sharing; see [linux/](linux/README.md) |
-| Android | Android 10+ | Needs an AI service key; subtitles for videos and streams, face-to-face interpreting; see [android/](android/README.md) |
-
-Installers are available on [the download page](https://cicada.indaloop.app/en/download/) and [Releases](https://github.com/quyen2867/cicada/releases). All four platforms share the same version number and meeting record format. The sections below use the Mac app to walk through the features.
-
-## Features
-
-### Live notes and bilingual transcript
-
-As you listen, Cicada organizes a summary, topics and key points, conclusions, to-dos, a fishbone diagram, and a glossary of names and terms. Click any conclusion or to-do to jump straight back to the original lines. Press `⌘F` to search—even misrecognized homophones show up.
-
-With an AI service connected, misheard names and terms are fixed on the spot: homophones are corrected right away, while unfamiliar names are asked about once and fixed automatically once you confirm. You can paste common terms into **Word list** in Settings ahead of time. After the meeting, select **Edit line…** to batch-fix the same misheard word across the whole session, with full undo support.
-
-### Live subtitles and language detection
-
-Cicada detects the spoken language within seconds and translates it into your system language; press `⌃⌥S` to switch display modes. The subtitle bar only appears when someone speaks and turns see-through under your pointer so it stays out of the way. On macOS 26 with Apple silicon, Cicada also re-listens on device to refine each line 15 to 30 seconds later, fixing typos and missed words.
-
-### In-person and hybrid meetings
-
-Click **Turn on mic** to capture people speaking in the room. Hybrid meetings use this same button: computer audio is marked **Online** and microphone audio is marked **In room**, combined in a single record (on macOS 14 and 15, turning on the mic listens only to the room). On speakers, Cicada automatically deduplicates audio; with headphones on, both sides can talk at once and both are kept. Windows and Linux follow the same rules.
-
-On a Mac, the small arrow beside the button picks which microphone to use (an iPhone or a conference mic, say) without changing the system default. What the mic hears only goes into the notes, never into the meeting; for the other side to hear you, use simultaneous interpreting below.
-
-### Simultaneous interpreting
-
-Hold the right `⌥` key and speak so the other side hears your translated voice in the meeting app.
-
-On a Mac, you can also turn on **Hands-free** in **Settings › Interpreting**: just start talking while listening to a meeting, the meeting audio automatically ducks, and your translated voice goes out after a 1-second pause. It pauses while the mic is on, and we recommend switching back to the talk key when others are nearby so their voices aren't mistaken for yours.
-
-Turning on interpreting switches the system microphone to BlackHole 2ch, a virtual driver you can download and install with one click. With a Ling API key, you can use natural voices or clone your own voice from an 8 to 30 second recording; without a key, you can still use built-in macOS voices. Windows and Linux interpreting, and Android's In person, can use your own voice too, cloned from a 10 to 15 second recording with a Ling key.
+**Hoạt động ở đâu**: Bất cứ thứ gì phát ra âm thanh trên máy tính của bạn—Tencent Meeting, Feishu, DingTalk, WeCom, Zoom, Teams, Google Meet, Webex, Discord và trò chuyện thoại Telegram, cùng với X Spaces, YouTube, Twitch, Bilibili Live, podcast và các trang web. Trên điện thoại, hệ thống chặn ghi âm từ các ứng dụng gọi điện và họp—hãy bật loa ngoài và dùng chế độ **Trực tiếp (In person)** thay thế.
 
 <p align="center">
-  <img src="docs/interpreting.png" width="640" alt="Interpreting settings showing the right Option talk key, target language, Ming voice previews, and macOS voices">
+  <img src="docs/demo.gif" width="800" alt="Một buổi phát trực tiếp tiếng Anh trên YouTube với ghi chú tiếng Trung, chủ đề và sơ đồ xương cá của Cicada bên phải, cùng phụ đề song ngữ ở dưới">
 </p>
 
-### Meeting records
+## Nền tảng
 
-Bilingual transcripts, notes, and raw audio recordings are saved on your device. Click any line to play from that point while the text highlights and scrolls along. The on-device voiceprint model automatically separates speakers (and fills in their names when a Ling key is set), and you can rename or merge them anytime if someone is misidentified. On the Mac, name a speaker and click **Remember this voice** (check with them first) and later meetings recognize them; the voiceprint stays on this Mac, and **Settings › General › Remember speakers** manages or deletes it. Right now "you" in the record only covers what you say while holding the talk key; capturing what you say directly in the meeting is on the [roadmap](#roadmap).
+| Nền tảng | Yêu cầu | Ghi chú |
+|---|---|---|
+| Mac | macOS 14.4+, Apple silicon / Intel | Đầy đủ tính năng. Nhận diện ngay trên thiết bị với Apple silicon (không cần khóa API); Intel cần khóa Ling (giọng nói được nhận diện bởi Ming) |
+| Windows | Windows 10 2004+, x64 / ARM64 | Cần khóa dịch vụ AI (Ling, OpenRouter, ZenMux, v.v.); xem [windows/](windows/README.md) |
+| Linux | Máy tính để bàn Ubuntu 22.04 / 24.04 | Cần khóa dịch vụ AI; cửa sổ ghi chú sẽ hiện trong khi chia sẻ màn hình; xem [linux/](linux/README.md) |
+| Android | Android 10+ | Cần khóa dịch vụ AI; phụ đề cho video và livestream, thông dịch trực tiếp; xem [android/](android/README.md) |
 
-After a meeting, you can generate notes retroactively, click the summary, a conclusion or a to-do in the main window to fix it in place, use **Transcribe Again** on the recording if the wrong language was picked, export to Markdown, Word, and SRT subtitles, or transcribe local audio and video files via **File › Import Recording or Video…**. On the Mac, **Copy Notes** (⇧⌘C) pastes into Feishu, Notion or Word with its headings, lists and fishbone picture, and as Markdown into a chat. Turn on **Settings › General › Save to folder** and each meeting is also automatically saved as Markdown (with frontmatter at the top for agents) into an Obsidian vault or another folder, updating automatically whenever you rename it or regenerate its notes.
+Bộ cài đặt có trên [trang tải](https://cicada.indaloop.app/en/download/) và [Releases](https://github.com/quyen2867/cicada/releases). Cả bốn nền tảng dùng chung một số phiên bản và định dạng bản ghi cuộc họp. Các phần bên dưới dùng ứng dụng Mac để giới thiệu tính năng.
 
-Click **Share…** to generate a link to the notes (optionally including the full bilingual transcript) with an expiration time and password; before uploading, it automatically blocks keys, unpublished company info, and other sensitive content.
+## Tính năng
+
+### Ghi chú trực tiếp và bản ghi song ngữ
+
+Trong khi nghe, Cicada sắp xếp tóm tắt, chủ đề và ý chính, kết luận, việc cần làm, sơ đồ xương cá và bảng thuật ngữ. Nhấn vào bất kỳ kết luận hoặc việc cần làm nào để quay lại ngay dòng gốc. Nhấn `⌘F` để tìm kiếm—ngay cả từ đồng âm bị nhận diện sai cũng hiện ra.
+
+Khi đã kết nối dịch vụ AI, tên và thuật ngữ bị nghe nhầm sẽ được sửa ngay tại chỗ: từ đồng âm được hiệu đính tức thì, còn tên lạ sẽ được hỏi một lần và tự động sửa sau khi bạn xác nhận. Bạn có thể điền sẵn các thuật ngữ thường dùng vào **Word list** trong phần Cài đặt. Sau cuộc họp, chọn **Edit line…** để sửa hàng loạt cùng một từ bị nghe nhầm trong toàn bộ phiên, với hỗ trợ hoàn tác đầy đủ.
+
+### Phụ đề trực tiếp và nhận diện ngôn ngữ
+
+Cicada nhận diện ngôn ngữ đang nói trong vài giây và dịch sang ngôn ngữ hệ thống của bạn; nhấn `⌃⌥S` để đổi chế độ hiển thị. Thanh phụ đề chỉ xuất hiện khi có người nói và trở nên trong suốt khi trỏ chuột vào để không che khuất. Trên macOS 26 với Apple silicon, Cicada còn nghe lại ngay trên máy để tinh chỉnh từng dòng sau 15 đến 30 giây, sửa lỗi chính tả và từ bị sót.
+
+### Cuộc họp trực tiếp và hỗn hợp
+
+Nhấn **Turn on mic** để thu âm người nói trong phòng. Cuộc họp hỗn hợp dùng chung nút này: âm thanh máy tính được ghi nhãn **Online** và âm thanh mic ghi nhãn **In room**, gộp trong một bản ghi duy nhất (trên macOS 14 và 15, bật mic chỉ nghe phòng). Khi dùng loa, Cicada tự loại bỏ âm thanh trùng lặp; khi đeo tai nghe, cả hai bên có thể nói cùng lúc và đều được ghi lại. Windows và Linux áp dụng quy tắc tương tự.
+
+Trên Mac, mũi tên nhỏ bên cạnh nút cho phép chọn mic sử dụng (ví dụ iPhone hoặc mic hội nghị) mà không đổi mic mặc định của hệ thống. Âm thanh mic thu được chỉ đưa vào ghi chú, không bao giờ phát vào cuộc họp; để bên kia nghe được bạn, hãy dùng tính năng thông dịch đồng thời bên dưới.
+
+### Thông dịch đồng thời
+
+Giữ phím `⌥` bên phải và nói để bên kia nghe giọng nói đã dịch của bạn trong ứng dụng họp.
+
+Trên Mac, bạn cũng có thể bật **Hands-free** trong **Settings › Interpreting**: chỉ cần bắt đầu nói trong khi nghe cuộc họp, âm thanh cuộc họp sẽ tự động giảm nhỏ và giọng nói đã dịch của bạn được phát ra sau một khoảng dừng 1 giây. Tính năng này tạm dừng khi mic đang bật, và nên quay lại dùng phím nói khi có người ở gần để giọng của họ không bị nhầm thành của bạn.
+
+Bật thông dịch sẽ chuyển mic hệ thống sang BlackHole 2ch, một trình điều khiển ảo bạn có thể tải và cài đặt chỉ với một nhấn. Với khóa API Ling, bạn có thể dùng giọng tự nhiên hoặc nhân bản giọng của mình từ đoạn thu 8 đến 30 giây; không có khóa thì vẫn dùng được giọng có sẵn của macOS. Thông dịch trên Windows và Linux, chế độ Trực tiếp trên Android cũng có thể dùng giọng của bạn, nhân bản từ đoạn thu 10 đến 15 giây với khóa Ling.
 
 <p align="center">
-  <img src="docs/records.png" width="640" alt="Meeting records window showing identified speakers and a line-by-line English and Chinese transcript">
+  <img src="docs/interpreting.png" width="640" alt="Cài đặt thông dịch với phím nói Option phải, ngôn ngữ đích, bản nghe thử giọng Ming và các giọng macOS">
 </p>
 
-## Privacy & Permissions
+### Bản ghi cuộc họp
 
-**Apple silicon Macs**: Recording and speech recognition run on your computer; audio never leaves it. Only the recognized text is sent out (for translation and meeting notes). Exceptions: the lines you speak during interpreting with a Ling key configured, clicking **Use Ling for Now**, or switching to a self-hosted service in **Settings › AI Service** will send audio to the corresponding service. Without an API key, live subtitles, translation, meeting records, and interpreting all work for free. Live notes, one-step voice translation, and voice cloning require your own Ling (Ant Group's LLM service) API key. An hour of meetings costs roughly ¥0.15 to ¥1 RMB, and Ling provides ¥10 of free credit every month, enough for 10 to 50 hours.
+Bản ghi song ngữ, ghi chú và tệp âm thanh gốc được lưu trên thiết bị của bạn. Nhấn vào bất kỳ dòng nào để phát từ vị trí đó, văn bản sẽ được tô sáng và cuộn theo. Mô hình nhận diện giọng nói ngay trên máy tự tách người nói (và điền tên khi có khóa Ling), bạn có thể đổi tên hoặc gộp họ bất cứ lúc nếu nhận diện nhầm. Trên Mac, hãy đặt tên cho người nói và nhấn **Remember this voice** (nên hỏi ý kiến họ trước) để các cuộc họp sau nhận ra họ; dấu giọng nói chỉ lưu trên Mac này, quản lý hoặc xóa trong **Settings › General › Remember speakers**. Hiện tại mục "bạn" trong bản ghi chỉ gồm những gì bạn nói khi giữ phím nói; việc ghi lại trực tiếp lời bạn nói đang nằm trong [lộ trình](#roadmap).
 
-**Intel Macs, Windows, Linux, Android**: Speech recognition runs in the cloud and requires an AI service key; audio is sent in segments to Ling's Ming or your chosen service (OpenRouter, ZenMux, etc.). Recordings and meeting records still stay only on your device.
+Sau cuộc họp, bạn có thể tạo ghi chú sau, nhấn vào tóm tắt, kết luận hoặc việc cần làm trong cửa sổ chính để sửa ngay tại chỗ, dùng **Transcribe Again** trên bản ghi nếu chọn nhầm ngôn ngữ, xuất sang Markdown, Word và phụ đề SRT, hoặc chuyển văn bản tệp âm thanh/video địa phương qua **File › Import Recording or Video…**. Trên Mac, **Copy Notes** (⇧⌘C) dán vào Feishu, Notion hoặc Word kèm tiêu đề, danh sách và hình sơ đồ xương cá, hoặc dạng Markdown vào khung trò chuyện. Bật **Settings › General › Save to folder** để mỗi cuộc họp cũng tự động lưu thành Markdown (có phần frontmatter ở đầu cho các agent) vào vault Obsidian hoặc thư mục khác, và tự cập nhật khi bạn đổi tên hoặc tạo lại ghi chú.
 
-The Mac app only asks for a permission when you use the corresponding feature, and everything else works normally if you decline:
+Nhấn **Share…** để tạo liên kết tới ghi chú (có thể kèm toàn bộ bản ghi song ngữ) với thời hạn và mật khẩu; trước khi tải lên, ứng dụng tự chặn khóa API, thông tin công ty chưa công bố và các nội dung nhạy cảm khác.
 
-| Permission | What it's for | Without it |
+<p align="center">
+  <img src="docs/records.png" width="640" alt="Cửa sổ bản ghi cuộc họp với người nói được nhận diện và bản ghi song ngữ Anh - Trung từng dòng">
+</p>
+
+## Quyền riêng tư & Quyền truy cập
+
+**Mac Apple silicon**: Việc ghi âm và nhận diện giọng nói chạy trên máy của bạn; âm thanh không bao giờ rời đi. Chỉ văn bản đã nhận diện được gửi ra (để dịch và viết ghi chú). Ngoại lệ: các dòng bạn nói khi thông dịch có cấu hình khóa Ling, nhấn **Use Ling for Now**, hoặc chuyển sang dịch vụ tự host trong **Settings › AI Service** sẽ gửi âm thanh tới dịch vụ tương ứng. Không có khóa API, phụ đề trực tiếp, dịch, bản ghi cuộc họp và thông dịch đều miễn phí. Ghi chú trực tiếp, dịch giọng nói một bước và nhân bản giọng nói cần khóa API Ling (dịch vụ LLM của Ant Group) của riêng bạn. Một giờ họp tốn khoảng ¥0,15 đến ¥1 nhân dân tệ, và Ling cấp ¥10 tín dụng miễn phí mỗi tháng, đủ cho 10 đến 50 giờ.
+
+**Mac Intel, Windows, Linux, Android**: Nhận diện giọng nói chạy trên đám mây và cần khóa dịch vụ AI; âm thanh được gửi theo từng đoạn tới Ming của Ling hoặc dịch vụ bạn chọn (OpenRouter, ZenMux, v.v.). Bản ghi âm và bản ghi cuộc họp vẫn chỉ lưu trên thiết bị của bạn.
+
+Ứng dụng Mac chỉ xin quyền khi bạn dùng tính năng tương ứng, và mọi thứ khác vẫn hoạt động bình thường nếu bạn từ chối:
+
+| Quyền | Dùng để | Nếu không cấp |
 |---|---|---|
-| System audio recording (Screen & System Audio Recording) | Hears system audio for subtitles; never records the screen | Subtitles and notes won't work |
-| Microphone | Hold to talk or **Hands-free** for interpreting; click **Turn on mic** to listen to a meeting room | Can't speak to translate or listen to the room |
-| Input Monitoring | Detects the right `⌥` key (doesn't block or log other keys) | Switch to a `⌃`/`⌘` shortcut to skip this permission |
-| Administrator password | Installs the BlackHole 2ch virtual microphone (asked once) | The other side can't hear interpreting; everything else works |
+| Ghi âm hệ thống (Screen & System Audio Recording) | Nghe âm thanh hệ thống để tạo phụ đề; không bao giờ ghi màn hình | Phụ đề và ghi chú không hoạt động |
+| Microphone | Giữ để nói hoặc dùng **Hands-free** khi thông dịch; nhấn **Turn on mic** để nghe phòng họp | Không thể nói để dịch hoặc nghe phòng |
+| Input Monitoring | Nhận diện phím `⌥` bên phải (không chặn hay ghi lại phím khác) | Đổi sang phím tắt `⌃`/`⌘` để bỏ qua quyền này |
+| Mật khẩu quản trị | Cài mic ảo BlackHole 2ch (chỉ hỏi một lần) | Bên kia không nghe được thông dịch; các tính năng khác vẫn dùng được |
 
-- **Transparent networking**: Only connects to the internet for translation (`translate.googleapis.com`), your configured AI service (such as `api.ant-ling.com`), downloading the Apple-notarized BlackHole driver (verified against SHA-256), and checking GitHub once a day for updates. No analytics, no tracking, and no server of our own.
-- **Local storage**: Records and recordings live in `~/Library/Application Support/LiveSubs`. Your key and voice sample are readable only by your current system account and excluded from Time Machine and logs.
-- **Hidden from screen capture**: On Mac, screen sharing, screen recordings, and screenshots cannot capture the notes window. You can manually turn on **Show in screen sharing** when recording a demo.
+- **Mạng minh bạch**: Chỉ kết nối internet để dịch (`translate.googleapis.com`), tới dịch vụ AI bạn cấu hình (như `api.ant-ling.com`), tải trình điều khiển BlackHole đã được Apple notarize (đối chiếu SHA-256), và kiểm tra cập nhật GitHub mỗi ngày một lần. Không phân tích, không theo dõi và không có máy chủ riêng.
+- **Lưu trữ cục bộ**: Bản ghi và tệp âm thanh nằm trong `~/Library/Application Support/LiveSubs`. Khóa và mẫu giọng của bạn chỉ đọc được bởi tài khoản hệ thống hiện tại và bị loại khỏi Time Machine cùng nhật ký.
+- **Ẩn khỏi chụp màn hình**: Trên Mac, chia sẻ màn hình, quay màn hình và chụp ảnh màn hình không thể bắt được cửa sổ ghi chú. Bạn có thể bật thủ công **Show in screen sharing** khi cần quay demo.
 
-## Models
+## Mô hình
 
-The table below shows the setup on Apple silicon Macs. When using a self-hosted service (**Other (OpenAI-compatible)**), you can turn on **Send audio and text only to your service** in **Settings › AI Service** to bypass Google completely.
+Bảng dưới đây là thiết lập trên máy Mac Apple silicon. Khi dùng dịch vụ tự host (**Other (OpenAI-compatible)**), bạn có thể bật **Send audio and text only to your service** trong **Settings › AI Service** để bỏ hoàn toàn Google.
 
-| Feature | With a Ling key | Without a key / fallback |
+| Tính năng | Có khóa Ling | Không có khóa / dự phòng |
 |---|---|---|
-| Speech recognition and language detection | Apple `SpeechAnalyzer` / `SpeechTranscriber` (on device); macOS 14.4–15 uses `SFSpeechRecognizer` (on device, needs Dictation) | Same |
-| Translating finished sentences | Ling `Ling-3.1-flash` (can be changed to `Ling-3.0-flash` in Settings › AI Service) | Google Translate → Apple `Translation` (on device, macOS 26 only) |
-| Translating the sentence still being spoken | Google Translate | Shows original text until replaced by the full-sentence translation |
-| Live notes and post-meeting full version | Ling `Ling-3.1-flash` | Not available |
-| Checking if the key works | Ling `Ling-3.0-tiny` (1 token) | — |
-| Interpreting: hearing and translating | Ming `Ming-3.0-audio-flash` (one step) | Apple on-device recognition + translation chain above |
-| Interpreting: voice output and voice cloning | Ming `Ming-3.0-tts-0.5B` | Built-in Mac voices (`AVSpeechSynthesizer`), no cloning |
-| Speaker identification | WeSpeaker ResNet34-LM (bundled, runs on device via Core ML) | Same |
+| Nhận diện giọng nói và phát hiện ngôn ngữ | Apple `SpeechAnalyzer` / `SpeechTranscriber` (trên thiết bị); macOS 14.4–15 dùng `SFSpeechRecognizer` (trên thiết bị, cần bật Dictation) | Giống như trên |
+| Dịch câu đã nói xong | Ling `Ling-3.1-flash` (đổi sang `Ling-3.0-flash` trong Settings › AI Service) | Google Translate → Apple `Translation` (trên thiết bị, chỉ macOS 26) |
+| Dịch câu đang được nói | Google Translate | Hiện bản gốc cho đến khi thay bằng bản dịch toàn câu |
+| Ghi chú trực tiếp và bản đầy đủ sau họp | Ling `Ling-3.1-flash` | Không có |
+| Kiểm tra khóa có hoạt động không | Ling `Ling-3.0-tiny` (1 token) | — |
+| Thông dịch: nghe và dịch | Ming `Ming-3.0-audio-flash` (một bước) | Nhận diện trên thiết bị của Apple + chuỗi dịch ở trên |
+| Thông dịch: phát giọng và nhân bản giọng | Ming `Ming-3.0-tts-0.5B` | Giọng có sẵn của Mac (`AVSpeechSynthesizer`), không nhân bản |
+| Nhận diện người nói | WeSpeaker ResNet34-LM (đóng gói, chạy trên thiết bị qua Core ML) | Giống như trên |
 
-## Setting up a Ling API key
+## Cấu hình khóa API Ling
 
-1. Sign up and log in on the [Ling open platform](https://chat.ant-ling.com/platform/api), create a token, and copy the key starting with `sk-`.
-2. Open **Settings › AI Service** in Cicada (or the banner at the top of the notes window), paste the key, and save.
+1. Đăng ký và đăng nhập trên [nền tảng mở Ling](https://chat.ant-ling.com/platform/api), tạo token và sao chép khóa bắt đầu bằng `sk-`.
+2. Mở **Settings › AI Service** trong Cicada (hoặc biểu ngữ ở đầu cửa sổ ghi chú), dán khóa và lưu.
 
-**Can't sign up for Ling?** At the top right of **Settings › AI Service** (or by clicking **Can't use Ling?** during onboarding), you can switch to OpenRouter, ZenMux, OpenAI, or any OpenAI-compatible service (including local or LAN services like Ollama, vLLM, SGLang, Qwen3-ASR, and Whisper).
+**Không đăng ký được Ling?** Ở góc trên bên phải của **Settings › AI Service** (hoặc nhấn **Can't use Ling?** trong khi thiết lập), bạn có thể chuyển sang OpenRouter, ZenMux, OpenAI hoặc bất kỳ dịch vụ tương thích OpenAI nào (kể cả dịch vụ chạy locally hoặc trong LAN như Ollama, vLLM, SGLang, Qwen3-ASR và Whisper).
 
-After switching, live notes and full-sentence translation still work, and OpenRouter and ZenMux can also use natural Gemini voices for interpreting; one-step voice translation and voice cloning are supported only by Ling. With a self-hosted service, notes and speaker naming can use a stronger model of their own, or connect to another service (enter its own address and key); search for models in the list, or type one in directly if it isn't found. When Windows, Linux, or Android switches to another service, listening to the other side also goes through the new service, so subtitles run 1–2 seconds behind Ling. If a connection fails, Settings tells you directly whether it's a key, model, or proxy issue (see the [setup page](https://cicada.indaloop.app/en/start/#proxy) for proxy details).
+Sau khi đổi, ghi chú trực tiếp và dịch toàn câu vẫn hoạt động, OpenRouter và ZenMux cũng dùng được giọng Gemini tự nhiên cho thông dịch; dịch giọng một bước và nhân bản giọng chỉ Ling hỗ trợ. Với dịch vụ tự host, ghi chú và đặt tên người nói có thể dùng mô hình mạnh hơn riêng, hoặc kết nối dịch vụ khác (nhập địa chỉ và khóa riêng); tìm mô hình trong danh sách hoặc nhập trực tiếp nếu không có. Khi Windows, Linux hoặc Android đổi sang dịch vụ khác, việc nghe bên kia cũng đi qua dịch vụ mới, nên phụ đề chậm hơn Ling khoảng 1–2 giây. Nếu kết nối thất bại, phần Cài đặt báo trực tiếp đó là lỗi khóa, mô hình hay proxy (xem [trang hướng dẫn](https://cicada.indaloop.app/en/start/#proxy) để biết chi tiết proxy).
 
-## Requirements & Installation
+## Yêu cầu & Cài đặt
 
-Installers are on the [Releases page](https://github.com/quyen2867/cicada/releases/latest) and [the website](https://cicada.indaloop.app), and you can verify SHA-256 checksums against `checksums.txt` in Releases. If you run into questions, open an issue at [quyen2867/cicada](https://github.com/quyen2867/cicada/issues).
+Bộ cài đặt nằm trên [trang Releases](https://github.com/quyen2867/cicada/releases/latest) và [trang web](https://cicada.indaloop.app); bạn đối chiếu checksum SHA-256 với `checksums.txt` trong Releases. Nếu có thắc mắc, hãy mở Issue tại [quyen2867/cicada](https://github.com/quyen2867/cicada/issues).
 
 ### Mac
 
-Requires macOS 14.4+ (Apple silicon and Intel). On Apple silicon with macOS 14.4–15, first go to **System Settings › Keyboard** to turn on **Dictation** and add the languages you want heard; macOS 26 uses the new on-device model directly without needing Dictation; Intel Macs use cloud-based Ming recognition and require a Ling key.
+Cần macOS 14.4+ (Apple silicon và Intel). Trên Apple silicon dùng macOS 14.4–15, trước tiên vào **System Settings › Keyboard** để bật **Dictation** và thêm ngôn ngữ cần nhận diện; macOS 26 dùng trực tiếp mô hình mới trên thiết bị, không cần Dictation; máy Intel dùng nhận diện Ming trên đám mây và cần khóa Ling.
 
-Download `Cicada-<version>-macOS-AppleSilicon.dmg` or `Cicada-<version>-macOS-Intel.dmg` and drag Cicada into Applications (verify with `shasum -a 256 Cicada-*.dmg`). The app is signed and notarized by Apple, so it opens with a double-click. Follow the onboarding guide to grant permissions and try the sample meeting.
+Tải `Cicada-<version>-macOS-AppleSilicon.dmg` hoặc `Cicada-<version>-macOS-Intel.dmg` rồi kéo Cicada vào Applications (kiểm tra bằng `shasum -a 256 Cicada-*.dmg`). Ứng dụng được ký và notarize bởi Apple nên mở bằng cách nhấn đúp. Làm theo hướng dẫn ban đầu để cấp quyền và thử cuộc họp mẫu.
 
 <p align="center">
-  <img src="docs/onboarding.png" width="640" alt="Onboarding step 2 playing a two-person sample meeting with live bilingual subtitles">
+  <img src="docs/onboarding.png" width="640" alt="Bước thiết lập thứ hai phát cuộc họp mẫu hai người với phụ đề song ngữ trực tiếp">
 </p>
 
 ### Windows
 
-Requires Windows 10 2004+ (x64 or Snapdragon ARM64). Download the installer and double-click to install without admin rights. If SmartScreen blocks it, click **More info › Run anyway**. When you use interpreting, the guide walks you through installing the free VB-Cable virtual microphone.
+Cần Windows 10 2004+ (x64 hoặc Snapdragon ARM64). Tải bộ cài và nhấn đúp để cài không cần quyền quản trị. Nếu SmartScreen chặn, nhấn **More info › Run anyway**. Khi dùng thông dịch, hướng dẫn sẽ hỗ trợ cài mic ảo VB-Cable miễn phí.
 
 ### Linux
 
-Requires Ubuntu 22.04 or 24.04 desktop (x86_64 or arm64). Download `Cicada-<version>-Linux.tar.gz` and run `tar xzf Cicada-<version>-Linux.tar.gz && cicada-linux/install.sh` in a terminal. Interpreting automatically creates a "Cicada Microphone" with no driver to install. Linux windows cannot hide from screen sharing, so the notes window indicates that it is visible when sharing your screen. To enable **Settings › General › Save meeting audio**, first install system third-party media formats (such as `ubuntu-restricted-extras`) to provide an AAC encoder. Turning on **Settings › Word list › Fix misheard words live** sends one extra text request per sentence.
+Cần máy để bàn Ubuntu 22.04 hoặc 24.04 (x86_64 hoặc arm64). Tải `Cicada-<version>-Linux.tar.gz` rồi chạy `tar xzf Cicada-<version>-Linux.tar.gz && cicada-linux/install.sh` trong terminal. Tính năng thông dịch tự tạo "Cicada Microphone" mà không cần cài driver. Cửa sổ trên Linux không thể ẩn khỏi chia sẻ màn hình, nên cửa sổ ghi chú sẽ báo rằng nó đang hiện khi bạn chia sẻ màn hình. Để bật **Settings › General › Save meeting audio**, trước tiên hãy cài các định dạng phương tiện bên thứ ba của hệ thống (như `ubuntu-restricted-extras`) để có bộ mã AAC. Bật **Settings › Word list › Fix misheard words live** sẽ gửi thêm một yêu cầu văn bản cho mỗi câu.
 
 ### Android
 
-Requires Android 10+. Download and install `Cicada-<version>-Android.apk`; on Android 15 and later, allow restricted settings in App info the first time you turn on floating subtitles. It also includes on-device voiceprints to separate speakers and fixes misheard words live while listening. Call and meeting apps block internal audio capture on Android—just put the call on speaker and switch to **In person**.
+Cần Android 10+. Tải và cài `Cicada-<version>-Android.apk`; trên Android 15 trở lên, hãy cho phép cài đặt bị hạn chế trong Thông tin ứng dụng khi bật phụ đề nổi lần đầu. Ứng dụng cũng có nhận diện giọng nói trên thiết bị để tách người nói và sửa từ nghe nhầm ngay khi nghe. Các ứng dụng gọi điện và họp trên Android chặn thu âm nội bộ—hãy bật loa ngoài và chuyển sang chế độ **In person**.
 
-## Roadmap
+## Lộ trình
 
-In rough order of priority; feel free to open an Issue for what you'd like to see. See [docs/ROADMAP.md](docs/ROADMAP.md) for details.
+Xếp theo thứ tự ưu tiên sơ bộ; bạn thoải mái mở Issue để đề xuất tính năng muốn có. Xem chi tiết tại [docs/ROADMAP.md](docs/ROADMAP.md).
 
-- **Record my own speech**: Continuously listen to the microphone with echo cancellation during meetings so what you say directly is also included in records and notes.
-- **Windows code signing**: Official signing for the Windows installer to eliminate the security prompt (the Mac app is already notarized), and AI keys back in the system keychain.
-- **Speaker recognition on the other platforms**: The Mac already remembers frequent coworkers' voices and recognizes them in later meetings; Windows, Linux and Android come next.
-- **Notes without a key**: Generate meeting notes on supported Macs using Apple's on-device models.
-- **Android on app stores**: No more manual APK installs.
-- **iPhone and iPad**: Starting with listening to meeting rooms, face-to-face interpreting, and meeting records.
+- **Ghi lại lời tôi nói**: Liên tục nghe mic với khử tiếng vang trong cuộc họp để lời bạn nói trực tiếp cũng có trong bản ghi và ghi chú.
+- **Ký mã số cho Windows**: Ký chính thức cho bộ cài Windows để bỏ cảnh báo bảo mật (ứng dụng Mac đã được notarize), và đưa khóa AI vào keychain hệ thống.
+- **Nhận diện người nói trên các nền tảng khác**: Mac đã nhớ giọng của đồng nghiệp thường gặp và nhận ra họ ở các cuộc họp sau; Windows, Linux và Android sẽ được tiếp theo.
+- **Ghi chú không cần khóa**: Tạo ghi chú cuộc họp trên các máy Mac được hỗ trợ bằng mô hình trên thiết bị của Apple.
+- **Android lên cửa hàng ứng dụng**: Không còn phải cài APK thủ công.
+- **iPhone và iPad**: Bắt đầu với nghe phòng họp, thông dịch trực tiếp và bản ghi cuộc họp.
 
-## Uninstall
+## Gỡ cài đặt
 
-Quit Cicada and drag it from the Applications folder to the Trash. Meeting records and recordings are in `~/Library/Application Support/LiveSubs` and can be deleted manually if no longer needed. To clear settings, run:
+Thoát Cicada và kéo ứng dụng từ thư mục Applications vào Thùng rác. Bản ghi và tệp âm thanh nằm trong `~/Library/Application Support/LiveSubs`, có thể xóa thủ công nếu không cần nữa. Để xóa cài đặt, chạy:
 
 ```bash
 defaults delete com.quyen2867.cicada
 ```
 
-## Development
+## Phát triển
 
-The Mac app only requires Xcode Command Line Tools (`xcode-select --install`) and has no third-party dependencies. On macOS 27, if `SwiftUIMacros` is reported missing, install full Xcode and run `sudo xcode-select -s /Applications/Xcode.app`. For building on other platforms, see [windows/README.md](windows/README.md), [linux/README.md](linux/README.md), and [android/README.md](android/README.md).
+Ứng dụng Mac chỉ cần Xcode Command Line Tools (`xcode-select --install`) và không có phụ thuộc bên thứ ba. Trên macOS 27, nếu báo thiếu `SwiftUIMacros`, hãy cài Xcode đầy đủ và chạy `sudo xcode-select -s /Applications/Xcode.app`. Để build các nền tảng khác, xem [windows/README.md](windows/README.md), [linux/README.md](linux/README.md) và [android/README.md](android/README.md).
 
 ```bash
-scripts/build.sh            # dev build → build/Cicada.app ("Cicada Dev", runs alongside the release app)
+scripts/build.sh            # build dev → build/Cicada.app ("Cicada Dev", chạy song song với bản release)
 open build/Cicada.app
-scripts/package.sh          # package release DMG, zip, and SHA-256 checksums
+scripts/package.sh          # đóng gói DMG, zip và checksum SHA-256
 ```
 
-See [AGENTS.md](AGENTS.md) for code architecture. The website source is in `site/` (generated by `scripts/site.py`), and release history is in [CHANGELOG.md](CHANGELOG.md) or on the [website changelog](https://cicada.indaloop.app/changelog/).
+Xem [AGENTS.md](AGENTS.md) để biết kiến trúc mã nguồn. Mã nguồn trang web nằm trong `site/` (tạo bởi `scripts/site.py`), và lịch sử phát hành nằm trong [CHANGELOG.md](CHANGELOG.md) hoặc [trang changelog](https://cicada.indaloop.app/changelog/).
 
-## License
+## Giấy phép
 
-This project is licensed under [Apache-2.0](LICENSE). The BlackHole 2ch virtual microphone driver is licensed under the GPL; it is not bundled in the installer and is downloaded from its official URL when you click install. The bundled voiceprint model is [WeSpeaker](https://github.com/wenet-e2e/wespeaker)'s ResNet34-LM trained on VoxCeleb (CC BY 4.0), converted to Core ML by `scripts/convert-voiceprint.py`.
+Dự án được cấp phép theo [Apache-2.0](LICENSE). Trình điều khiển mic ảo BlackHole 2ch được cấp phép GPL; nó không được đóng gói trong bộ cài mà được tải từ địa chỉ chính thức khi bạn nhấn cài đặt. Mô hình nhận diện giọng đi kèm là [WeSpeaker](https://github.com/wenet-e2e/wespeaker) ResNet34-LM huấn luyện trên VoxCeleb (CC BY 4.0), chuyển sang Core ML bởi `scripts/convert-voiceprint.py`.
