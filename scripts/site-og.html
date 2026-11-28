@@ -80,6 +80,12 @@ const CARDS = {
     todoLabel: "할 일", todos: ["Emma: 월요일까지 릴리스 노트", "나: 자막 용어 확인"],
     heard: "So the launch moves to next Thursday, right?", said: "출시가 다음 주 목요일로 미뤄지죠?" },
 };
+  vi: { lang: "vi", cjk: "'Noto Sans SC'", name: "Cicada", en: "", slogan: "Mọi cuộc gọi, mọi buổi phát trực tiếp,<br>không còn rào cản ngôn ngữ.", size: "54px",
+    sub: ["Hiểu. ", "Nói lại. ", "Ghi nhớ."],
+    pill: "Miễn phí · Mã nguồn mở · Mac · Windows · Linux · Android", apps: "Zoom · Teams · Meet · YouTube",
+    notes: "Ghi chú trực tiếp", meeting: "Họp ra mắt · 23:14", decisionLabel: "Kết luận", decision: "Dời ngày ra mắt sang thứ Năm tuần sau, khóa tính năng trước thứ Ba.",
+    todoLabel: "Việc cần làm", todos: ["Emma: báo cáo phát hành trước thứ Hai", "Tôi: kiểm tra phụ đề tiếng Nhật"],
+    heard: "So the launch moves to next Thursday, right?", said: "Vậy là dời sang thứ Năm tuần sau phải không?" },
 const c = CARDS[new URLSearchParams(location.search).get("lang")] || CARDS.zh;
 const $ = id => document.getElementById(id);
 document.documentElement.lang = c.lang;

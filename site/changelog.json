@@ -7,6 +7,17 @@
     "image": null,
     "items": [
       {
+        "kind": "new",
+        "platforms": [
+          "mac",
+          "windows",
+          "linux",
+          "android"
+        ],
+        "title": "界面、README 和官网新增越南语。",
+        "text": "设置 › 语言 › 界面语言里可选 Tiếng Việt（Mac 和 iOS 跟随系统语言）；README 和官网都加了越南语版本。"
+      },
+      {
         "kind": "improved",
         "platforms": [
           "mac"

@@ -1,0 +1,11 @@
+CFBundleName = "Cicada";
+CFBundleDisplayName = "Cicada";
+NSAudioCaptureUsageDescription = "Cicada cần đọc âm thanh đang được hệ thống phát để tạo phụ đề thời gian thực.";
+NSMicrophoneUsageDescription = "Khi bạn nhấn và giữ phím tắt để nói, Cicada yêu cầu micrô dịch lời nói của bạn sang ngôn ngữ của bên kia; khi nghe phòng hội nghị, micro được sử dụng để lắng nghe những người trong phòng.";
+NSSpeechRecognitionUsageDescription = "Cicada yêu cầu quyền nhận dạng giọng nói để chuyển đổi âm thanh thành văn bản.";
+NSLocalNetworkUsageDescription = "Nó chỉ được sử dụng để kết nối với máy chủ LAN mà bạn đã điền vào dịch vụ AI. Cicada sẽ không tìm thấy hoặc kết nối với các thiết bị khác.";
+NSDocumentsFolderUsageDescription = "Sau cuộc họp, hãy lưu biên bản và bản ghi vào thư mục bạn chọn.";
+NSDesktopFolderUsageDescription = "Sau cuộc họp, hãy lưu biên bản và bản ghi vào thư mục bạn chọn.";
+NSDownloadsFolderUsageDescription = "Sau cuộc họp, hãy lưu biên bản và bản ghi vào thư mục bạn chọn.";
+NSRemovableVolumesUsageDescription = "Sau cuộc họp, hãy lưu biên bản và bản ghi vào thư mục bạn chọn.";
+NSNetworkVolumesUsageDescription = "Sau cuộc họp, hãy lưu biên bản và bản ghi vào thư mục bạn chọn.";
