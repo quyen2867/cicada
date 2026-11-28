@@ -29,6 +29,8 @@
 
 <p align="center"><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a></p>
 
+> **保守: [@quyen2867](https://github.com/quyen2867)** — このリポジトリは [wquguru/cicada](https://github.com/wquguru/cicada) のフォークです。オリジナルの作品とクレジットは [@wquguru](https://github.com/wquguru) に属し、Apache-2.0 ライセンスです。
+
 > [!WARNING]
 > **お知らせ**: Cicada はいかなる暗号資産・トークン・NFT とも無関係です。コインを発行したことはなく、今後も発行しません。
 
@@ -49,7 +51,7 @@
 | Linux | Ubuntu 22.04 / 24.04 デスクトップ | AI サービスのキーが必要。メモのウィンドウは画面共有に映ります。[linux/](linux/README.md) を参照 |
 | Android | Android 10 以降 | AI サービスのキーが必要。動画や配信の字幕、対面での通訳。[android/](android/README.md) を参照 |
 
-インストーラーは[公式サイトのダウンロードページ](https://cicada.indaloop.app/ja/download/)と [Releases](https://github.com/wquguru/cicada/releases) にあります。4 つのプラットフォームはバージョン番号と会議の記録形式を共有しており、以下では Mac 版を例に機能を説明します。
+インストーラーは[公式サイトのダウンロードページ](https://cicada.indaloop.app/ja/download/)と [Releases](https://github.com/quyen2867/cicada/releases) にあります。4 つのプラットフォームはバージョン番号と会議の記録形式を共有しており、以下では Mac 版を例に機能を説明します。
 
 ## 主な機能
 
@@ -138,7 +140,7 @@ Mac 版は使う機能に必要な権限だけを求め、拒否してもほか�
 
 ## 動作環境とインストール
 
-インストーラーはすべて [Releases ページ](https://github.com/wquguru/cicada/releases/latest)または[公式サイト](https://cicada.indaloop.app/ja/)にあり、Releases の `checksums.txt` で SHA-256 を照合できます。質問があれば X で作者の [@wquguru](https://x.com/wquguru) までご連絡ください。
+インストーラーはすべて [Releases ページ](https://github.com/quyen2867/cicada/releases/latest)または[公式サイト](https://cicada.indaloop.app/ja/)にあり、Releases の `checksums.txt` で SHA-256 を照合できます。質問があれば X で作者の [@wquguru](https://x.com/wquguru) までご連絡ください。
 
 ### Mac
 

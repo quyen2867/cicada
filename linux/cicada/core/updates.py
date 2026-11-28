@@ -18,7 +18,7 @@ import urllib.request
 from . import jsonfmt, proxy
 from .support import Log, Paths
 
-FEED = "https://api.github.com/repos/wquguru/cicada/releases?per_page=20"
+FEED = "https://api.github.com/repos/quyen2867/cicada/releases?per_page=20"
 EVERY = 4 * 60 * 60
 STALE = 60 * 60
 USER_AGENT = "Cicada-Linux"

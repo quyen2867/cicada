@@ -90,7 +90,7 @@ Smoke check: onboarding, sample meeting, one AI service with a good key, End Mee
 
 ## 4. Publish (only if the gate holds)
 
-- `echo y | scripts/publish-release.sh <x.y.z>`, then `scripts/deploy-site.sh` from the release worktree. Neither commits. `gh api repos/wquguru/cicada/releases/latest -q .tag_name` must be the new tag.
+- `echo y | scripts/publish-release.sh <x.y.z>`, then `scripts/deploy-site.sh` from the release worktree. Neither commits. `gh api repos/quyen2867/cicada/releases/latest -q .tag_name` must be the new tag.
 - Real in-app update from the previous version: on every platform when the updater, installer or signing changed (Mac: the old app from `~/backup` in the VM; Windows: tray dot; Linux: tray; Android: update check), else on the Mac only.
 - If the update is broken: `gh release edit v<prev> --latest`, `gh release edit v<x.y.z> --draft=true`, fix, recut. Once a published version was downloaded, fix in the next patch instead.
 

@@ -29,6 +29,8 @@
 
 <p align="center"><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a></p>
 
+> **由 [@quyen2867](https://github.com/quyen2867) 维护** — 本仓库是 [wquguru/cicada](https://github.com/wquguru/cicada) 的分支。原始作品与版权归 [@wquguru](https://github.com/wquguru) 所有，采用 Apache-2.0 许可证。
+
 > [!WARNING]
 > **声明**: 知了与任何加密货币、代币或 NFT 无关，从未发行、也不会发行任何币。
 
@@ -49,7 +51,7 @@
 | Linux | Ubuntu 22.04 / 24.04 桌面版 | 需 AI 服务 key；纪要窗会被屏幕共享看到，见 [linux/](linux/README.md) |
 | Android | Android 10+ | 需 AI 服务 key；视频与直播字幕、面对面互译，见 [android/](android/README.md) |
 
-安装包都在 [官网下载页](https://cicada.indaloop.app/download/) 和 [Releases](https://github.com/wquguru/cicada/releases)。四个平台共用版本号和会议记录格式，下面以 Mac 版为例说明功能。
+安装包都在 [官网下载页](https://cicada.indaloop.app/download/) 和 [Releases](https://github.com/quyen2867/cicada/releases)。四个平台共用版本号和会议记录格式，下面以 Mac 版为例说明功能。
 
 ## 主要功能
 
@@ -138,7 +140,7 @@ Mac 版用到什么功能才要什么权限，拒了也不耽误别的功能：
 
 ## 系统要求与安装
 
-安装包都在 [Releases 页面](https://github.com/wquguru/cicada/releases/latest) 或 [官网](https://cicada.indaloop.app)，可用 Releases 里的 `checksums.txt` 核对 SHA-256。有问题可以去 X 找作者 [@wquguru](https://x.com/wquguru)。
+安装包都在 [Releases 页面](https://github.com/quyen2867/cicada/releases/latest) 或 [官网](https://cicada.indaloop.app)，可用 Releases 里的 `checksums.txt` 核对 SHA-256。有问题可以去 X 找作者 [@wquguru](https://x.com/wquguru)。
 
 ### Mac
 

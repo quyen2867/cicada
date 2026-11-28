@@ -43,7 +43,7 @@ class UpdateChecker(
     }
 
     companion object {
-        const val FEED = "https://api.github.com/repos/wquguru/cicada/releases?per_page=20"
+        const val FEED = "https://api.github.com/repos/quyen2867/cicada/releases?per_page=20"
         const val STALE = 3600_000L
 
         fun due(last: Long?, now: Long, age: Long): Boolean =

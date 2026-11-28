@@ -29,6 +29,8 @@
 
 <p align="center"><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a></p>
 
+> **Maintained by [@quyen2867](https://github.com/quyen2867)** — this repository is a fork of [wquguru/cicada](https://github.com/wquguru/cicada). All original work and credit belong to [@wquguru](https://github.com/wquguru); licensed under Apache-2.0.
+
 > [!WARNING]
 > **Notice**: Cicada has nothing to do with any cryptocurrency, token or NFT. We have never issued a coin and never will.
 
@@ -49,7 +51,7 @@ In meetings or livestreams, Cicada gives you live bilingual subtitles and writes
 | Linux | Ubuntu 22.04 / 24.04 desktop | Needs an AI service key; the notes window is visible in screen sharing; see [linux/](linux/README.md) |
 | Android | Android 10+ | Needs an AI service key; subtitles for videos and streams, face-to-face interpreting; see [android/](android/README.md) |
 
-Installers are available on [the download page](https://cicada.indaloop.app/en/download/) and [Releases](https://github.com/wquguru/cicada/releases). All four platforms share the same version number and meeting record format. The sections below use the Mac app to walk through the features.
+Installers are available on [the download page](https://cicada.indaloop.app/en/download/) and [Releases](https://github.com/quyen2867/cicada/releases). All four platforms share the same version number and meeting record format. The sections below use the Mac app to walk through the features.
 
 ## Features
 
@@ -138,7 +140,7 @@ After switching, live notes and full-sentence translation still work, and OpenRo
 
 ## Requirements & Installation
 
-Installers are on the [Releases page](https://github.com/wquguru/cicada/releases/latest) and [the website](https://cicada.indaloop.app), and you can verify SHA-256 checksums against `checksums.txt` in Releases. If you run into questions, reach out to the author [@wquguru](https://x.com/wquguru) on X.
+Installers are on the [Releases page](https://github.com/quyen2867/cicada/releases/latest) and [the website](https://cicada.indaloop.app), and you can verify SHA-256 checksums against `checksums.txt` in Releases. If you run into questions, reach out to the author [@wquguru](https://x.com/wquguru) on X.
 
 ### Mac
 

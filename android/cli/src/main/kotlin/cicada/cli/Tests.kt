@@ -1370,7 +1370,7 @@ object Tests {
     }
 
     private fun release(tag: String, vararg assets: String, draft: Boolean = false, pre: Boolean = false) = mapOf(
-        "tag_name" to tag, "html_url" to "https://github.com/wquguru/cicada/releases/tag/$tag", "draft" to draft, "prerelease" to pre,
+        "tag_name" to tag, "html_url" to "https://github.com/quyen2867/cicada/releases/tag/$tag", "draft" to draft, "prerelease" to pre,
         "assets" to assets.map { mapOf("name" to it, "browser_download_url" to "https://github.com/dl/$it", "size" to 1234L) })
 
     fun findsTheNewestAndroidRelease() {
