@@ -26,11 +26,6 @@
 </p>
 
 <p align="center">⭐ Đặt Star cho repo nếu bạn thấy hữu ích để tìm lại sau này nhé</p>
-
-<p align="center"><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.vi.md">Tiếng Việt</a></p>
-
-> **Được duy trì bởi [@quyen2867](https://github.com/quyen2867)** · Giấy phép Apache-2.0.
-
 > [!WARNING]
 > **Lưu ý**: Cicada không liên quan đến bất kỳ loại tiền mã hóa, token hay NFT nào. Chúng tôi chưa từng phát hành đồng coin nào và sẽ không bao giờ làm vậy.
 
